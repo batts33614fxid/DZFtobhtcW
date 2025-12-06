@@ -1,0 +1,15 @@
+import random
+
+foods = ["pizza", "burger", "sushi", "tacos", "pasta"]
+random_food = random.choice(foods)
+
+if random_food == "pizza":
+    print("I'm craving a slice of pizza!")
+elif random_food == "burger":
+    print("A juicy burger sounds perfect right now!")
+elif random_food == "sushi":
+    print("Sushi is always a good choice for a meal.")
+elif random_food == "tacos":
+    print("Tacos are a great option for a quick bite.")
+else:
+    print("I'm in the mood for some delicious pasta.")
